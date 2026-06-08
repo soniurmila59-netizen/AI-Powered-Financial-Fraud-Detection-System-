@@ -1,0 +1,2 @@
+Transaction_Amount,Vendor_Risk_Score,Transaction_Hour,Tax_Discrepancy_Pct,Is_Fraud,DBSCAN_Cluster
+541778.3612316116,9.559641768020136,2.468423777714625,29.539827184262684,1.0,-1
